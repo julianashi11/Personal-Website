@@ -6,6 +6,9 @@
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Caveat:wght@400;600&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
     <title>Juliana Shi</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -104,7 +107,6 @@
     <p class = "roles-label">I am born and raised on O'ahu, Hawai'i! I am a Computer science & Math major with a minor in HCI at Washington University in St.Louis. From developing AI models to detect diabetes to building a travel itineary app, my passion is rooted in making people's lives easier and fun! In my free time, you can find me cooking new recipes, going to the beach, and playing with my two dogs!</p>
       <div class = "roles-label roles-block"><u>Here is what I am currently up to:</u>
           <ul class = "current-roles">
-            <li>Incoming SWE Intern @ <a href="https://www.blackrock.com/us/individual/about-us/about-blackrock?cid=ppc:corpq2q4:reputation:blk::xall:::phrase:0:0:::0:0:0:AMRS:US&gclsrc=aw.ds&gad_source=1&gad_campaignid=21584717446&gbraid=0AAAAACc6WDHJQxJMCHfkjkPWU64DM-jgy&gclid=Cj0KCQiAxbjZBhCtARIsAKOx9-5vAArIlVU89CapWoWL47AdIcHblNl77RS6uPj-J46N72DUFZyw73EaAnWjEALw_wcB">BlackRock</a></li> 
 
             <li>Forward Deployed Engineering Intern @ <a href="https://www.tinicum.com/">Tinicum Incorporated</a></li> 
 
@@ -243,9 +245,9 @@
 ══════════════════════════════ -->
 <section class="projects-section" id="projects">
   <div class="projects-header">
-    <h2 class="projects-title">Projects</h2>
+    <h2 class="projects-title">Project Gallery</h2>
     <p class="projects-note">Museum Exhibit: click a painting for more details.</p>
-    <p class="projects-note">I am a huge fan of Werner Bronkhorst and his work!</p>
+    <p class="projects-note">I am a huge fan of Werner Bronkhorst's work!</p>
   </div>
  
   <div class="exhibit-grid">
@@ -278,6 +280,18 @@
         <p class="exhibit-description">AI app that transforms social media travel clips into complete itinerary plans.</p>
       </div>
     </article>
+
+    <article class="exhibit-item reveal exhibit-item-fourth">
+      <button class="exhibit-frame" onclick="openModal('instagram')" aria-label="Open details for Focused Visit Instagram Notifications project">
+        <img class="exhibit-art" src="p4.png" alt="Painting for Instagram Notification project">
+      </button>
+      <div class="exhibit-plaque">
+        <h3 class="exhibit-title">Focused Visit - Instagram Notifications</h3>
+        <p class="exhibit-description">A project that explores the impact of Instagram notifications on user engagement and mental health, analyzing patterns and proposing strategies for healthier social media usage.
+        </p>
+      </div>
+    </article>
+
   </div>
 </section>
  
@@ -382,6 +396,17 @@
       bullets: [
         'Engineered an AI-powered mobile platform to convert unstructured social media videos into optimized, end-to-end travel itineraries using React Native, Vercel, and OpenAI.',
         'Built a scalable AI pipeline to extract, enrich, and algorithmically optimize data with APIs (Google Maps, Places, Calendar).'
+      ]
+    },
+    instagram: {
+      title: 'Focused Visit: Instagram Notifications',
+      tech: 'Product Management · Figma',
+      bullets: [
+        'Led 2 PMs and 2 designers to define Focused Visit, an Instagram notification-to-exit experience for college students who drift into Reels, from problem statement to prototype and launch plan.',
+        'Wrote the PRD with a journey map locating regret at the missing stopping point, and prioritized features (P0 to P2) by user value, business impact and feasibility.',
+        'Identified a competitive gap: Instagram and TikTok control when notifications arrive, but neither shapes what happens after the tap.',
+        "Defined primary, secondary and guardrail KPIs (click-through, opt-outs, 7-day repeat engagement) so reducing regret wouldn't cost engagement.",
+        'Directed a Figma prototype of DM, story and post flows, planned a 5-person usability test against a baseline, and designed a three-phase A/B rollout with metric-based decision gates.'
       ]
     }
   };

@@ -545,7 +545,10 @@
 
   .exhibit-item-right {
     transform: translateY(-28px);
-    grid-column: 1 / -1;
+  }
+
+  .exhibit-item-fourth {
+    transform: translateY(-4px);
   }
 
   .exhibit-frame {
@@ -952,7 +955,8 @@
     .exhibit-grid { grid-template-columns: 1fr; gap: 2rem; }
     .exhibit-item-left,
     .exhibit-item-center,
-    .exhibit-item-right { transform: none; }
+    .exhibit-item-right,
+    .exhibit-item-fourth { transform: none; }
     .folder-img { width: 160px; }
     .project-folder { max-width: 300px; }
 
